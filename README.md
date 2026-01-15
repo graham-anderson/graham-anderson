@@ -1,16 +1,21 @@
-## Hi there 👋
+# _Graham Anderson ESET 469 GitHub Markdown Profile_
+### Graham Anderson
+### ESET Major (Spring 2026)
 
-<!--
-**graham-anderson/graham-anderson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+#### What I plan to use GitHub for
+- AI facial recognition models
+- open source resources to learn about IoT
 
-Here are some ideas to get you started:
+---
+#### Current projects
+- AI Facial Recognition Medication Dispenser
+- ETS DAC Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+#### Fun Facts
+- Interested in embedded systems
+- Loves to swim and play water polo
+- Plays card games and board games
+- Once lived in Belgium
+- Went to Big Bend over winter break 
